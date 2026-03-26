@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Maple Lane Receipt Matcher</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink:       #1a1a18;
+      --muted:     #5a5850;
+      --rule:      #d6cebc;
+      --bg:        #faf8f3;
+      --cream:     #f2ede2;
+      --accent:    #3d6b4f;
+      --accent-lt: #e8f0eb;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 300;
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 3rem 2rem 2.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 18px,
+        rgba(255,255,255,.04) 18px,
+        rgba(255,255,255,.04) 19px
+      );
+    }
+    .badge {
+      display: inline-block;
+      font-family: 'Source Serif 4', serif;
+      font-size: .72rem;
+      font-weight: 400;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.7);
+      border: 1px solid rgba(255,255,255,.3);
+      padding: .3em .9em;
+      border-radius: 2px;
+      margin-bottom: 1rem;
+      position: relative;
+    }
+    header h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 600;
+      letter-spacing: -.01em;
+      position: relative;
+      line-height: 1.2;
+    }
+    header p {
+      margin-top: .6rem;
+      font-size: .9rem;
+      color: rgba(255,255,255,.75);
+      position: relative;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+    }
+
+    /* ── Preamble box ── */
+    .preamble {
+      background: var(--accent-lt);
+      border-left: 3px solid var(--accent);
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 2.5rem;
+      font-size: .95rem;
+      color: var(--accent);
+      border-radius: 0 4px 4px 0;
+    }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: var(--cream);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      padding: 1.2rem 1.5rem;
+      margin: 1.2rem 0;
+      font-size: .95rem;
+    }
+    .highlight strong {
+      font-style: normal;
+      font-weight: 600;
+      color: var(--accent);
+      display: block;
+      margin-bottom: .3rem;
+    }
+
+    /* ── Sections ── */
+    section {
+      margin-bottom: 2.4rem;
+      padding-bottom: 2.4rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    section:last-of-type { border-bottom: none; }
+
+    h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: .75rem;
+      display: flex;
+      align-items: baseline;
+      gap: .6rem;
+    }
+    h2 .num {
+      font-family: 'Source Serif 4', serif;
+      font-size: .78rem;
+      font-weight: 400;
+      letter-spacing: .1em;
+      color: var(--muted);
+      min-width: 1.8rem;
+    }
+
+    p { margin-bottom: .85rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding-left: 1.2rem;
+      margin-bottom: .85rem;
+    }
+    ul li {
+      position: relative;
+      padding-left: 1.1rem;
+      margin-bottom: .4rem;
+    }
+    ul li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    strong { font-weight: 400; font-style: italic; }
+
+    /* ── Table ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: .93rem;
+    }
+    th {
+      background: var(--accent);
+      color: #fff;
+      text-align: left;
+      padding: .6rem .9rem;
+      font-family: 'Playfair Display', serif;
+      font-weight: 400;
+      font-size: .9rem;
+    }
+    td {
+      padding: .6rem .9rem;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: var(--cream); }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--cream);
+      border-top: 1px solid var(--rule);
+      text-align: center;
+      padding: 2rem;
+      font-size: .82rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Legal Document</div>
+  <h1>Privacy Policy</h1>
+  <p>Maple Lane Receipt Matcher &nbsp;·&nbsp; Effective Date: March 26, 2026</p>
+</header>
+
+<div class="container">
+
+  <div class="preamble">
+    This Privacy Policy explains how the Maple Lane Receipt Matcher application handles information.
+    We are committed to transparency: this application is designed to keep your data on your own device.
+  </div>
+
+  <section>
+    <h2><span class="num">1.</span> About This Application</h2>
+    <p>The Maple Lane Receipt Matcher ("Application") is a privately used desktop tool developed for internal bookkeeping purposes for Maple Lane Labradors. It connects to QuickBooks Online ("QBO") via the Intuit Developer API to match scanned receipt files with existing purchase transactions and attach those receipts to the corresponding records.</p>
+    <p>This Application is not a commercial product or SaaS service. It is used by a small number of authorized individuals within the same business.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2.</span> Information We Access</h2>
+    <p>To perform its function, the Application accesses the following categories of information:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Source</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Receipt filenames</td>
+          <td>Local device</td>
+          <td>Parse date, vendor, category, and amount</td>
+        </tr>
+        <tr>
+          <td>Receipt file contents (PDF/image)</td>
+          <td>Local device</td>
+          <td>Attach to matching QBO transaction</td>
+        </tr>
+        <tr>
+          <td>QBO purchase transactions</td>
+          <td>Intuit API</td>
+          <td>Find transactions matching the receipt</td>
+        </tr>
+        <tr>
+          <td>QBO vendor names</td>
+          <td>Intuit API</td>
+          <td>Fuzzy-match against receipt filename</td>
+        </tr>
+        <tr>
+          <td>OAuth tokens (access & refresh)</td>
+          <td>Intuit OAuth 2.0</td>
+          <td>Authenticate API requests</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="num">3.</span> How We Use This Information</h2>
+    <p>All information accessed by the Application is used solely to carry out the receipt-matching and attachment workflow. Specifically:</p>
+    <ul>
+      <li>Receipt files are read, matched to transactions, and uploaded to QBO via the Intuit API</li>
+      <li>QBO transaction data is queried and used only for comparison and matching — it is never stored permanently by the Application</li>
+      <li>OAuth tokens are stored locally on your device in a configuration file (<code>receipt_matcher_config.json</code>) to avoid requiring re-authentication on every run</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">4.</span> Data Storage</h2>
+    <div class="highlight">
+      <strong>Key commitment</strong>
+      The Application does not operate any server, database, or cloud storage. All data remains on your local device or within your QuickBooks Online account.
+    </div>
+    <p>The only file written to disk by the Application is the local configuration file, which contains:</p>
+    <ul>
+      <li>Your QBO OAuth access token and refresh token</li>
+      <li>Your QBO Realm ID (company identifier)</li>
+      <li>The last-used receipts folder path</li>
+    </ul>
+    <p>This file is stored on your local device and is your responsibility to protect. We recommend ensuring the file is not accessible to unauthorized users on your system.</p>
+    <p>Processing logs (text files summarizing each run) are also saved locally alongside the Application. They contain filenames, matched vendor names, and transaction amounts — no passwords or tokens.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">5.</span> Data Sharing</h2>
+    <p>The Application transmits data in only two directions:</p>
+    <ul>
+      <li><strong>To Intuit's API:</strong> Receipt files are uploaded and transaction queries are sent to QuickBooks Online servers as needed to perform the matching and attachment tasks. This transmission is governed by Intuit's own Privacy Policy and Terms of Service.</li>
+      <li><strong>No other third parties:</strong> The Application does not send your data to any analytics service, advertising network, or other third party.</li>
+    </ul>
+    <p>The Licensor does not receive, access, or store any of your financial data or receipt files.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6.</span> Intuit / QuickBooks Online</h2>
+    <p>This Application integrates with QuickBooks Online using the Intuit OAuth 2.0 authorization framework. Your QBO username and password are entered directly on Intuit's own login page — the Application never sees or handles your QBO password.</p>
+    <p>Intuit's privacy practices are governed by their Privacy Statement, available at <a href="https://www.intuit.com/privacy/statement/" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">intuit.com/privacy/statement</a>.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7.</span> Data Retention</h2>
+    <p>The Application does not retain data beyond your local device. You may delete the configuration file, log files, and receipt files at any time using standard file management tools on your device.</p>
+    <p>Receipts that have been attached to QBO transactions are governed by your QuickBooks Online data retention settings and Intuit's policies.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">8.</span> Security</h2>
+    <p>The Application uses HTTPS for all communication with the Intuit API. OAuth tokens are stored in a plain-text JSON file on your local device. You are responsible for your device's security, including file system permissions and access controls.</p>
+    <p>If you suspect your OAuth tokens have been compromised, you may revoke the Application's access at any time from within your QuickBooks Online account settings under "Connected Apps."</p>
+  </section>
+
+  <section>
+    <h2><span class="num">9.</span> Children's Privacy</h2>
+    <p>This Application is a business tool intended solely for adult users engaged in bookkeeping activities. It does not knowingly collect or process any information from individuals under the age of 13.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">10.</span> Your Rights</h2>
+    <p>Because the Application does not collect or store your personal data on any remote server, there is no centralized data profile to access, correct, or delete. Your financial data lives in your QuickBooks Online account, and you may manage it directly within QBO.</p>
+    <p>If you wish to revoke this Application's API access to your QBO account, you may do so at any time within QuickBooks Online under <em>Settings → Apps → Connected Apps</em>.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">11.</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we do, we will revise the effective date at the top of this page. Continued use of the Application following any changes constitutes your acceptance of the updated policy.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">12.</span> Contact</h2>
+    <p>If you have questions or concerns about this Privacy Policy or the Application's data practices, please contact the Licensor through the contact information associated with the Maple Lane Labradors QuickBooks Online developer account.</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Maple Lane Labradors &nbsp;·&nbsp; <a href="eula.html">End User License Agreement</a></p>
+  <p style="margin-top:.4rem;">This application integrates with QuickBooks Online via the Intuit Developer API. Intuit and QuickBooks are trademarks of Intuit Inc.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>End User License Agreement — Maple Lane Receipt Matcher</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink:       #1a1a18;
+      --muted:     #5a5850;
+      --rule:      #d6cebc;
+      --bg:        #faf8f3;
+      --cream:     #f2ede2;
+      --accent:    #3d6b4f;
+      --accent-lt: #e8f0eb;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 300;
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 3rem 2rem 2.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 18px,
+        rgba(255,255,255,.04) 18px,
+        rgba(255,255,255,.04) 19px
+      );
+    }
+    .badge {
+      display: inline-block;
+      font-family: 'Source Serif 4', serif;
+      font-size: .72rem;
+      font-weight: 400;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.7);
+      border: 1px solid rgba(255,255,255,.3);
+      padding: .3em .9em;
+      border-radius: 2px;
+      margin-bottom: 1rem;
+      position: relative;
+    }
+    header h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 600;
+      letter-spacing: -.01em;
+      position: relative;
+      line-height: 1.2;
+    }
+    header p {
+      margin-top: .6rem;
+      font-size: .9rem;
+      color: rgba(255,255,255,.75);
+      position: relative;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+    }
+
+    /* ── Preamble box ── */
+    .preamble {
+      background: var(--accent-lt);
+      border-left: 3px solid var(--accent);
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 2.5rem;
+      font-size: .95rem;
+      color: var(--accent);
+      border-radius: 0 4px 4px 0;
+    }
+
+    /* ── Sections ── */
+    section {
+      margin-bottom: 2.4rem;
+      padding-bottom: 2.4rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    section:last-of-type { border-bottom: none; }
+
+    h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: .75rem;
+      display: flex;
+      align-items: baseline;
+      gap: .6rem;
+    }
+    h2 .num {
+      font-family: 'Source Serif 4', serif;
+      font-size: .78rem;
+      font-weight: 400;
+      letter-spacing: .1em;
+      color: var(--muted);
+      min-width: 1.8rem;
+    }
+
+    p { margin-bottom: .85rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding-left: 1.2rem;
+      margin-bottom: .85rem;
+    }
+    ul li {
+      position: relative;
+      padding-left: 1.1rem;
+      margin-bottom: .4rem;
+    }
+    ul li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    strong { font-weight: 400; font-style: italic; }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--cream);
+      border-top: 1px solid var(--rule);
+      text-align: center;
+      padding: 2rem;
+      font-size: .82rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Legal Agreement</div>
+  <h1>End User License Agreement</h1>
+  <p>Maple Lane Receipt Matcher &nbsp;·&nbsp; Effective Date: March 26, 2026</p>
+</header>
+
+<div class="container">
+
+  <div class="preamble">
+    Please read this agreement carefully before using the Maple Lane Receipt Matcher application.
+    By installing or using the software, you agree to be bound by these terms.
+  </div>
+
+  <section>
+    <h2><span class="num">1.</span> Definitions</h2>
+    <p><strong>"Application"</strong> means the Maple Lane Receipt Matcher software, including all related scripts, configuration files, and documentation.</p>
+    <p><strong>"Licensor"</strong> means the developer and operator of the Application.</p>
+    <p><strong>"You" or "User"</strong> means the individual or entity that has been granted access to the Application.</p>
+    <p><strong>"QuickBooks Online" or "QBO"</strong> means the accounting service provided by Intuit Inc., which this Application integrates with via Intuit's published API.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2.</span> Grant of License</h2>
+    <p>Subject to the terms of this Agreement, the Licensor grants You a limited, non-exclusive, non-transferable, revocable license to use the Application solely for Your internal bookkeeping and receipt management purposes in connection with Your QuickBooks Online account.</p>
+    <p>This Application is intended for use by a single authorized user or a small group of users within the same business entity (Maple Lane Labradors). It is not licensed for resale, redistribution, or use by unrelated third parties.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">3.</span> Permitted Use</h2>
+    <p>You may use the Application to:</p>
+    <ul>
+      <li>Parse locally stored receipt files according to a defined filename convention</li>
+      <li>Query your QuickBooks Online account for matching purchase transactions</li>
+      <li>Attach receipt files to matched transactions via the Intuit API</li>
+      <li>Organize receipt files into local subfolders based on processing outcome</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">4.</span> Restrictions</h2>
+    <p>You may not:</p>
+    <ul>
+      <li>Copy, modify, adapt, translate, or create derivative works of the Application without prior written consent from the Licensor</li>
+      <li>Reverse engineer, decompile, or disassemble the Application</li>
+      <li>Use the Application to access QuickBooks data of any entity other than your own authorized business</li>
+      <li>Sublicense, sell, rent, or transfer access to the Application to any third party</li>
+      <li>Use the Application in violation of Intuit's Developer Agreement, Terms of Service, or applicable laws</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">5.</span> QuickBooks Online Integration</h2>
+    <p>The Application connects to QuickBooks Online using the Intuit OAuth 2.0 protocol. Your QBO credentials are never stored by the Application — only OAuth access tokens and refresh tokens, which are saved locally on your device in a configuration file.</p>
+    <p>You are responsible for maintaining the security of your device and the configuration file. The Licensor is not responsible for unauthorized access resulting from inadequate device security.</p>
+    <p>This Application is not endorsed by, affiliated with, or sponsored by Intuit Inc.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6.</span> No Warranty</h2>
+    <p>THE APPLICATION IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.</p>
+    <p>The Licensor does not warrant that the Application will be error-free, uninterrupted, or that matches made between receipts and transactions will be accurate in all cases. You are responsible for reviewing all matched and unmatched results before relying on them for financial or tax purposes.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7.</span> Limitation of Liability</h2>
+    <p>To the fullest extent permitted by applicable law, the Licensor shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of or related to your use of the Application, even if the Licensor has been advised of the possibility of such damages.</p>
+    <p>The Licensor's total liability to You for any claim under this Agreement shall not exceed the amount paid by You for the Application in the twelve months preceding the claim.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">8.</span> Data Responsibility</h2>
+    <p>You retain full ownership of and responsibility for the receipt files and financial data processed by the Application. The Application processes all data locally on your device and transmits data only to the Intuit API as necessary to fulfill the Application's purpose (attaching receipts to transactions).</p>
+    <p>The Licensor does not collect, store, or process your financial data on any remote server.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">9.</span> Termination</h2>
+    <p>This license is effective until terminated. It will terminate automatically if You fail to comply with any term of this Agreement. Upon termination, You must cease all use of the Application and delete all copies in your possession.</p>
+    <p>The Licensor may terminate this license at any time with reasonable notice if the Application's API access is revoked or if the integration with QuickBooks Online is discontinued.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">10.</span> Governing Law</h2>
+    <p>This Agreement shall be governed by and construed in accordance with the laws of the State of Washington, without regard to its conflict of law provisions.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">11.</span> Changes to this Agreement</h2>
+    <p>The Licensor reserves the right to update this Agreement from time to time. Continued use of the Application after changes are posted constitutes acceptance of the revised Agreement.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">12.</span> Contact</h2>
+    <p>For questions regarding this Agreement, please contact the Licensor at the address associated with the Maple Lane Labradors QuickBooks Online developer account.</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Maple Lane Labradors &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a></p>
+  <p style="margin-top:.4rem;">This application integrates with QuickBooks Online via the Intuit Developer API. Intuit and QuickBooks are trademarks of Intuit Inc.</p>
+</footer>
+
+</body>
+</html>
